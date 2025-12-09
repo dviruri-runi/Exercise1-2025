@@ -1,7 +1,9 @@
 public class GoldCustomer extends StandardCustomer{
 
     public GoldCustomer(int id, String name) {
+
         super(id, name);
+
     }
 
     @Override
